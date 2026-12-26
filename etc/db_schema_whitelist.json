@@ -1,0 +1,13 @@
+{
+    "rkp_base_optout": {
+        "column": {
+            "entity_id": true,
+            "phone": true,
+            "created_at": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "RKP_BASE_OPTOUT_PHONE": true
+        }
+    }
+}

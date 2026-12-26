@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="Rkp\Base\Model\Log\Handler" type="Magento\Framework\Logger\Handler\Base">
+        <arguments>
+            <argument name="fileName" xsi:type="string">/var/log/rkp.log</argument>
+        </arguments>
+    </virtualType>
+    <type name="Rkp\Base\Model\Logger">
+        <arguments>
+            <argument name="name" xsi:type="string">rkp</argument>
+            <argument name="handlers" xsi:type="array">
+                <item name="default" xsi:type="object">Rkp\Base\Model\Log\Handler</item>
+            </argument>
+        </arguments>
+    </type>
+</config>
